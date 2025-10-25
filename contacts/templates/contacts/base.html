@@ -1,0 +1,15 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="utf-8">
+    <title>{% block title %}Contacts{% endblock %}</title>
+  </head>
+  <body>
+    <nav>
+      <a href="{% url 'contacts:list' %}">Contacts</a> |
+      <a href="{% url 'contacts:create' %}">New</a>
+    </nav>
+    <hr>
+    {% block content %}{% endblock %}
+  </body>
+</html>
